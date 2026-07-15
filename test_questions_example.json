@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is the deadline for the final project submission?",
+    "expected_keywords": ["deadline", "final project", "submission"]
+  },
+  {
+    "question": "What grading weight does the midterm have?",
+    "expected_keywords": ["midterm", "%", "weight"]
+  },
+  {
+    "question": "Who is the instructor's teaching assistant?",
+    "expected_keywords": ["teaching assistant", "TA"]
+  }
+]
